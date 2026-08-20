@@ -1,1 +1,26 @@
-Welcome to the partner-background-check wiki!
+# partner-background-check Wiki
+
+> 婚前 / 相亲对象背景核查技能（WorkBuddy Skill）——用官方公开渠道系统性核查潜在结婚对象，避免被隐瞒的学历造假、债务、失信、涉诉、婚史或健康问题。
+
+## 目录
+
+- [[安装与使用]] — 如何安装到 WorkBuddy 及触发方式
+- [[核查清单]] — 7 项核查维度总览表
+- [[渠道详情]] — 各官方渠道网址、操作步骤与坑点
+- [[红旗速查]] — 什么信号意味着"止损"
+- [[隐私与法律边界]] — 哪些不能查、怎么查才合法
+
+## 核心原则
+
+1. **公开渠道能查的，直接查**（企业信用、失信被执行、裁判文书——无需对方配合）。
+2. **涉及隐私的，先获得对方本人知情同意**（征信、婚史、体检——只能本人或授权查询）。
+3. **敏感信息只用于自己决策，不扩散、不威胁**。泄露他人隐私可能构成侵犯公民个人信息罪。
+
+## 技能文件
+
+- 仓库主文件：`SKILL.md`（位于仓库根目录）
+- 打包版：`partner-background-check.zip`（可直接导入 WorkBuddy）
+
+## 相关项目
+
+- 同作者技能仓库：[renovation-color-design](https://github.com/RichardWinters/renovation-color-design)（装修配色与材料设计）
